@@ -1,0 +1,55 @@
+.heatmap {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 1.25rem;
+  box-shadow: var(--shadow);
+}
+
+.heatmap__head h2 {
+  margin: 0;
+  font-size: 1.15rem;
+}
+
+.heatmap__sub {
+  margin: 0.35rem 0 1rem;
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+
+.heatmap__canvas {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 8px;
+  min-height: 120px;
+}
+
+@media (max-width: 720px) {
+  .heatmap__canvas {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+.heatmap__zone {
+  border-radius: 10px;
+  padding: 0.65rem 0.75rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  min-height: 72px;
+}
+
+.heatmap__zone-id {
+  font-size: 0.7rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  opacity: 0.9;
+}
+
+.heatmap__zone-label {
+  font-size: 0.8rem;
+  font-weight: 600;
+  margin-top: 0.15rem;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.35);
+}

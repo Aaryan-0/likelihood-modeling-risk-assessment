@@ -1,0 +1,42 @@
+/**
+ * Global styles — HCI: legible typography and restrained palette reduce cognitive load
+ * (visibility of system status + aesthetic and minimalist design — Nielsen heuristics).
+ */
+:root {
+  --bg: #0f1419;
+  --surface: #171e26;
+  --surface-2: #1f2833;
+  --border: #2a3544;
+  --text: #e8eef5;
+  --muted: #8b9aaf;
+  --risk-critical: #e53935;
+  --risk-high: #ff9800;
+  --risk-medium: #ffc107;
+  --risk-low: #43a047;
+  --accent: #26a69a;
+  --shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "DM Sans", system-ui, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+}

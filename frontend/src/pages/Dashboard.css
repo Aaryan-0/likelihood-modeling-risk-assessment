@@ -1,0 +1,212 @@
+.dashboard {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 1.75rem 1.25rem 3rem;
+}
+
+.dashboard__hero {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 1.25rem;
+  margin-bottom: 1.5rem;
+  padding-bottom: 1.25rem;
+  border-bottom: 1px solid var(--border);
+}
+
+.dashboard__eyebrow {
+  margin: 0;
+  font-size: 0.75rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--accent);
+  font-weight: 600;
+}
+
+.dashboard__title {
+  margin: 0.35rem 0 0;
+  font-size: clamp(1.5rem, 4vw, 2rem);
+  line-height: 1.15;
+}
+
+.dashboard__lede {
+  margin: 0.6rem 0 0;
+  max-width: 52ch;
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+
+.dashboard__lede strong {
+  color: var(--text);
+  font-weight: 600;
+}
+
+.dashboard__badge-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  align-content: flex-start;
+}
+
+.dashboard__pill {
+  font-size: 0.72rem;
+  letter-spacing: 0.06em;
+  font-weight: 600;
+  text-transform: uppercase;
+  padding: 0.35rem 0.65rem;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--muted);
+}
+
+.dashboard__banner {
+  padding: 0.75rem 1rem;
+  border-radius: 10px;
+  margin-bottom: 1rem;
+  font-size: 0.9rem;
+}
+
+.dashboard__banner--error {
+  background: rgba(229, 57, 53, 0.12);
+  border: 1px solid var(--risk-critical);
+  color: #ffcdd2;
+}
+
+.dashboard__grid-2 {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.dashboard__table-section {
+  margin-top: 1.5rem;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 1.25rem;
+  box-shadow: var(--shadow);
+}
+
+.dashboard__table-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  margin-bottom: 1rem;
+}
+
+.dashboard__table-head h2 {
+  margin: 0;
+  font-size: 1.15rem;
+}
+
+.dashboard__filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+
+.dashboard__filter {
+  border: 1px solid var(--border);
+  background: var(--surface-2);
+  color: var(--muted);
+  border-radius: 999px;
+  padding: 0.35rem 0.75rem;
+  font-size: 0.78rem;
+  font-weight: 600;
+  text-transform: capitalize;
+}
+
+.dashboard__filter--active {
+  color: var(--text);
+  border-color: var(--accent);
+  box-shadow: 0 0 0 1px var(--accent);
+}
+
+.dashboard__table-wrap {
+  overflow: auto;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+}
+
+.dashboard__table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.85rem;
+}
+
+.dashboard__table th,
+.dashboard__table td {
+  padding: 0.65rem 0.75rem;
+  text-align: left;
+  border-bottom: 1px solid var(--border);
+}
+
+.dashboard__table th {
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--muted);
+  background: var(--surface-2);
+}
+
+.dashboard__row {
+  cursor: pointer;
+  transition: background 0.15s ease;
+}
+
+.dashboard__row:hover,
+.dashboard__row:focus-visible {
+  background: rgba(38, 166, 154, 0.08);
+  outline: none;
+}
+
+.dashboard__muted {
+  color: var(--muted);
+  padding: 1rem !important;
+}
+
+.dashboard__risk-pill {
+  display: inline-block;
+  min-width: 2.5rem;
+  text-align: center;
+  padding: 0.2rem 0.5rem;
+  border-radius: 6px;
+  font-weight: 700;
+  font-size: 0.8rem;
+  background: var(--surface-2);
+}
+
+.dashboard__risk-pill[data-band="critical"] {
+  color: var(--risk-critical);
+  border: 1px solid rgba(229, 57, 53, 0.5);
+}
+.dashboard__risk-pill[data-band="high"] {
+  color: var(--risk-high);
+  border: 1px solid rgba(255, 152, 0, 0.45);
+}
+.dashboard__risk-pill[data-band="medium"] {
+  color: var(--risk-medium);
+  border: 1px solid rgba(255, 193, 7, 0.45);
+}
+.dashboard__risk-pill[data-band="low"] {
+  color: var(--risk-low);
+  border: 1px solid rgba(67, 160, 71, 0.45);
+}
+
+.dashboard__footer {
+  margin-top: 2rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--border);
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+
+.dashboard__footer em {
+  color: var(--text);
+  font-style: normal;
+  font-weight: 600;
+}

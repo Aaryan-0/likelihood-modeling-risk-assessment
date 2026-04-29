@@ -1,0 +1,95 @@
+.risk-matrix {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 1.25rem;
+  box-shadow: var(--shadow);
+}
+
+.risk-matrix__head {
+  margin-bottom: 1rem;
+}
+
+.risk-matrix__head h2 {
+  margin: 0;
+  font-size: 1.15rem;
+}
+
+.risk-matrix__sub {
+  margin: 0.35rem 0 0;
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+
+.risk-matrix__wrap {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 0.5rem 0.75rem;
+  align-items: center;
+}
+
+.risk-matrix__y-label {
+  writing-mode: vertical-rl;
+  transform: rotate(180deg);
+  font-size: 0.72rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--muted);
+  justify-self: center;
+}
+
+.risk-matrix__grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 6px;
+}
+
+.risk-matrix__cell {
+  aspect-ratio: 1;
+  border-radius: 8px;
+  border: 1px solid transparent;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 0.95rem;
+  min-height: 52px;
+}
+
+.risk-matrix__cell-count {
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.45);
+}
+
+.risk-matrix__x-labels {
+  grid-column: 2;
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 6px;
+  font-size: 0.65rem;
+  color: var(--muted);
+  text-align: center;
+}
+
+.risk-matrix__x-tick {
+  padding: 0 2px;
+  line-height: 1.2;
+}
+
+.risk-matrix__legend {
+  grid-column: 1 / -1;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem 1rem;
+  font-size: 0.75rem;
+  color: var(--muted);
+  margin-top: 0.5rem;
+}
+
+.risk-matrix__legend i {
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  border-radius: 2px;
+  margin-right: 0.35rem;
+  vertical-align: middle;
+}

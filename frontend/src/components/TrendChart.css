@@ -1,0 +1,48 @@
+.trend {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 1.25rem;
+  box-shadow: var(--shadow);
+}
+
+.trend__head h2 {
+  margin: 0;
+  font-size: 1.15rem;
+}
+
+.trend__sub {
+  margin: 0.35rem 0 1rem;
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+
+.trend__chart {
+  display: flex;
+  align-items: flex-end;
+  gap: 10px;
+  height: 160px;
+  padding-top: 0.5rem;
+}
+
+.trend__col {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  height: 100%;
+  gap: 8px;
+}
+
+.trend__bar {
+  width: 100%;
+  border-radius: 6px 6px 2px 2px;
+  min-height: 8px;
+  margin-top: auto;
+  box-shadow: inset 0 -2px 0 rgba(0, 0, 0, 0.15);
+}
+
+.trend__tick {
+  font-size: 0.72rem;
+  color: var(--muted);
+}
